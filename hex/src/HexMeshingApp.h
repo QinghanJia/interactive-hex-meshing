@@ -28,6 +28,9 @@ class HexMeshingApp : public vkoo::Application {
   void SaveScreenshot(const std::string& filename);
   void UpdateCameraAndLighting();
 
+  // Accessor for batch processing
+  GlobalController* GetGlobalController() { return global_controller_.get(); }
+
  private:
   struct AttachmentInfo {
     VkAttachmentLoadOp load_op;
